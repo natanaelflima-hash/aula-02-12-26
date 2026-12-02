@@ -1,0 +1,9 @@
+// ATIVIDADE //
+Erro na linha 1, está faltando o async com a função;
+Erro na linha 2, (id) com letra maiúscula;
+Erro na linha 5, falta o await, pois o fetch() é assincrono;
+Erro na linha 7, Falta o ponto de ! em (resposta.ok); 
+Erro na linha 11, falta executar o método json(), faltou o await;
+Erro na linha 13, Propriedade incorreta, correção console.log('Título: ' + post.title);
+Erro na linha 16, Variável incorreta, tem que declarar a Variável erro no catch;
+o HTMl não está linkado;
